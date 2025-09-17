@@ -1,0 +1,25 @@
+# FastAPI and web framework dependencies
+fastapi==0.116.2
+uvicorn[standard]==0.35.0
+python-multipart==0.0.20
+
+# Image processing dependencies
+opencv-python==4.12.0.88
+Pillow==11.3.0
+scikit-image==0.25.2
+imageio==2.37.0
+
+# Scientific computing dependencies
+numpy==2.2.6
+scipy==1.16.2
+
+# Data validation
+pydantic==2.11.9
+
+# Optional: Performance monitoring
+psutil==6.1.0
+
+# Development dependencies (optional)
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.28.1
